@@ -25,3 +25,6 @@ Cara mengoneksikan MongoDb dengan NodeJs App
 
 * Ubah **mo_purwokertojs** dengan nama database anda.
 * Mongoose secara otomatis generate collections dengan imbuhan huruf 's' disetiap collections yang dibuat. Misalkan anda membuat collection **event** di Models, maka secara otomatis akan tersimpan nama collection dengan **"events"**
+
+Import dan Export data Collection
+* https://docs.mongodb.com/compass/master/import-export/#import-data-into-a-collection
