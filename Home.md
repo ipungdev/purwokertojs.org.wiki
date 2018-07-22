@@ -6,7 +6,7 @@ Langkah Awal
 Cara membuat database : 
 * Pastikan server mongodb anda aktif!
 * Download aplikasi MongoDb Compass untuk mempermudah
-* Koneksikan MongoDb Compass anda agar terhubung dengan sever MongoDB dengan PORT 27017
+* Koneksikan MongoDb Compass anda agar terhubung dengan sever MongoDB dengan **PORT 27017**
 * Setelah terhubung anda bisa Create Database atau membuat database baru MongoDB
 
 Cara mengoneksikan MongoDb dengan NodeJs App
@@ -23,5 +23,5 @@ Cara mengoneksikan MongoDb dengan NodeJs App
 
 ***
 
-* Ubah mo_purwokertojs dengan nama database anda.
-* Mongoose secara otomatis generate collections dengan imbuhan huruf 's' disetiap collections yang dibuat. Misalkan anda membuat collection event di Models, maka secara otomatis akan tersimpan nama collection dengan "events"
+* Ubah **mo_purwokertojs** dengan nama database anda.
+* Mongoose secara otomatis generate collections dengan imbuhan huruf 's' disetiap collections yang dibuat. Misalkan anda membuat collection **event** di Models, maka secara otomatis akan tersimpan nama collection dengan **"events"**
