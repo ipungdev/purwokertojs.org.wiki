@@ -1,12 +1,15 @@
 Welcome to the purwokertojs.org wiki!
 
+Langkah Awal
+* Pastikan anda sudah menginstal package yang dibutuhkan anda bisa cek di package.json
+
 Cara membuat database : 
 * Pastikan server mongodb anda aktif!
 * Download aplikasi MongoDb Compass untuk mempermudah
 * Koneksikan MongoDb Compass anda agar terhubung dengan sever MongoDB dengan PORT 27017
 * Setelah terhubung anda bisa Create Database atau membuat database baru MongoDB
 
-Cara mengineksikan MongoDb dengan NodeJs App
+Cara mengoneksikan MongoDb dengan NodeJs App
 * Buka file app.js 
 * Cek code berikut
 
