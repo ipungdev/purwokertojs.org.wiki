@@ -28,3 +28,8 @@ Cara mengoneksikan MongoDb dengan NodeJs App
 
 Import dan Export data Collection
 * https://docs.mongodb.com/compass/master/import-export/#import-data-into-a-collection
+
+Membuat username dan password untuk super admin dengan ketik 
+node data/init 
+
+file admin diconfig di init.js
