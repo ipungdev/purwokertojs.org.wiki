@@ -30,6 +30,9 @@ Import dan Export data Collection
 * https://docs.mongodb.com/compass/master/import-export/#import-data-into-a-collection
 
 Membuat username dan password untuk super admin dengan ketik 
-node data/init 
+* node data/init 
 
-file admin diconfig di init.js
+* file admin diconfig di init.js
+* url admin : localhost:3000/administrator/login
+* username : superadmin
+* pass : rahasia123
